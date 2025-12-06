@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 不上传任何本地训练好的模型权重 / checkpoint
+ft_gpt2_squad/
+*.pt
+*.bin
+*.safetensors
+
+
